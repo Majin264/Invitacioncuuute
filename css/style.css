@@ -1,0 +1,140 @@
+/* ============= Pink Pixel Aesthetic ============= */
+:root{
+  --pink:#ff7ab6;
+  --pink2:#ff99c8;
+  --hot:#ff4fa3;
+  --lav:#c7a0ff;
+  --ink:#2a2030;
+  --cream:#fff5fb;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: radial-gradient(circle at 15% 10%, #f3b3d5 0%, #ffe3f1 40%, #ffd6eb 75%);
+  color:var(--ink);
+  font-family:'Press Start 2P', fantasy, -apple-system, 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, Roboto, Arial, monospace;
+  image-rendering: pixelated;
+  overflow-x:hidden;
+}
+
+#bg{position:fixed; inset:0; z-index:0}
+
+/* Layout */
+.container{position:relative; z-index:1; max-width:920px; margin:36px auto; padding:16px}
+.card{background:white; padding:20px; margin:12px 0}
+.center{text-align:center}
+.hide{display:none}
+.title{margin:0 0 6px 0; font-size:28px}
+.muted{opacity:.7; font-size:12px}
+.h2{margin:0 0 8px 0; font-size:18px; color:var(--hot)}
+.row{margin:4px 0 8px 0; font-size:12px}
+.lead{line-height:1.7}
+.hint{opacity:.7; font-size:12px; margin-top:10px}
+.foot{margin-top:10px; opacity:.7}
+
+/* Pixel border frame */
+.pixel-border{
+  border:6px solid var(--pink);
+  box-shadow:
+    0 0 0 4px white,
+    0 0 0 8px var(--pink2),
+    6px 6px 0 8px rgba(42,32,48,.08);
+  border-radius:12px;
+}
+
+/* Buttons */
+.btn{
+  --p: var(--pink);
+  appearance:none; border:0; cursor:pointer;
+  background: linear-gradient(var(--p), calc(100% - 6px), #e84f9a);
+  color:white; padding:12px 16px; margin-right:8px; font-size:14px;
+  border-radius:10px; box-shadow: 0 4px 0 #b23377, 0 10px 20px rgba(255,0,128,.2);
+  transition: transform .08s ease, box-shadow .08s ease, filter .2s;
+  justify-content: center; align-items: center; display: inline-flex;
+  left: 50%;
+
+}
+.btn:hover{transform: translateY(-2px); filter:saturate(1.1)}
+.btn:active{transform: translateY(2px); box-shadow: 0 2px 0 #b23377}
+.btn.primary{--p:var(--pink)}
+.btn.yes{--p:#ff6fb3}
+.btn.no{--p:var(--lav)}
+.btn.tiny{padding:8px 10px; font-size:12px}
+
+/* Countdown */
+.countdown{display:flex; gap:8px; margin:12px 0}
+.countdown div{
+  background:var(--cream);
+  border:3px solid var(--pink2);
+  border-radius:10px;
+  padding:10px 12px; text-align:center; min-width:70px;
+  box-shadow: inset 0 0 0 3px white, 2px 2px 0 var(--pink2);
+}
+.countdown span{display:block; font-size:20px; margin-bottom:4px}
+.countdown small{font-size:10px; color:#7a5b6b}
+
+/* Checklist */
+.details summary{cursor:pointer; margin:8px 0 12px 0}
+.list{list-style:none; padding:0; margin:0 0 6px 0}
+.list li{display:flex; align-items:center; gap:10px; padding:8px 0; border-bottom:1px dashed #ffd0e5}
+.list input[type="checkbox"]{width:18px; height:18px; accent-color:var(--hot)}
+.list .text{flex:1}
+.list .remove{margin-left:auto}
+.add{display:flex; gap:8px; margin-top:8px}
+.add input{flex:1; padding:8px; border:2px solid var(--pink2); border-radius:10px}
+
+/* Stickers */
+.stickers{margin-top:14px; display:flex; gap:12px; flex-wrap:wrap}
+.sticker{width:60px; height:60px; cursor:grab; user-select:none; filter:drop-shadow(0 4px 0 rgba(255,105,180,.35));}
+.sticker:active{cursor:grabbing}
+.sticker.heart{background: radial-gradient(circle at 50% 55%, #ff5faa 40%, #ff99c8 60%, #ffd3e6); clip-path: path("M30 12 C30 4 42 4 42 12 C42 16 38 20 34 24 C30 20 26 16 26 12 C26 4 38 4 38 12 Z")}
+.sticker.star{background: radial-gradient(circle,#ffd0e8 30%,#ffb1da 70%); clip-path: polygon(50% 0%, 62% 37%, 100% 37%, 69% 60%, 82% 100%, 50% 76%, 18% 100%, 31% 60%, 0% 37%, 38% 37%)}
+/* Cat-like pixel blob */
+.sticker.cat{
+  background: conic-gradient(from 45deg,#ffd3e6,#ffe6f1,#ffbfe0);
+  position:relative; border-radius:10px;
+}
+.sticker.cat::before{
+  content:""; position:absolute; left:8px; top:-6px; width:12px; height:12px; background:#ff9ec7; transform:skew(-10deg) rotate(-12deg);
+  box-shadow: 32px 6px 0 #ff9ec7;
+}
+.sticker.cat::after{
+  content:""; position:absolute; inset:0; background: radial-gradient(circle at 60% 50%, #ff8cb7 6px, transparent 7px),
+                                          radial-gradient(circle at 40% 50%, #ff8cb7 6px, transparent 7px);
+  opacity:.6;
+}
+
+/* RSVP msg */
+.msg{min-height:24px; margin-top:8px}
+
+.kitty {
+  width: 200px;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.kitty1 {
+  width: 200px;
+  position: fixed;
+  top: 250px;
+  right: 1145px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.kitty2 {
+  width: 200px;
+  position: fixed;
+  top: 400px;
+  right: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}

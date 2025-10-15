@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>💖 Pixel Pink Picnic</title>
+  <meta name="description" content="Invitación interactiva estilo pink + pixel aesthetic para un picnic romántico.">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+    <img class="kitty" src="img/Cats.jpg" alt="gatico">
+    <img class="kitty1" src="img/kitty.jpg" alt="gaticooo">
+    <img class="kitty2" src="img/Kittyyy.jpg" alt="gatico">
+  <main class="container">
+    <header class="card pixel-border center">
+      <h1 class="title">Estas invitado al picnic 😸</h1>
+      <p class="muted">Estoy muy emocionada por esta cita contigo</p>
+    </header>
+
+    <section class="card pixel-border" id="intro">
+      <p class="lead">
+        Holii <span id="recipient">@tyler</span>,
+        Quiero invitarte a un picnic conmigo. ¿Te gustaría?
+      </p>
+      <button class="btn primary" id="open">Abrir invitación</button>
+      <p class="hint">Tip: clic en el fondo 💗</p>
+    </section>
+
+    <section class="card pixel-border hide" id="invite">
+      <h2 class="h2">🧺 Picnic</h2>
+      <p class="row">📍 <strong id="place">Parque lineal la frontera</strong></p>
+      <p class="row">🗓 <strong id="dateText">Miercoles 15 de Octubre</strong> · 🕓 <strong id="timeText">4:00 p.m.</strong></p>
+
+      <div class="countdown" id="countdown" role="timer" aria-live="polite">
+        <div><span id="dd">--</span><small>días</small></div>
+        <div><span id="hh">--</span><small>horas</small></div>
+        <div><span id="mm">--</span><small>min</small></div>
+        <div><span id="ss">--</span><small>seg</small></div>
+      </div>
+
+      <p> Confirma tu invitación aquí ✨</p>
+
+      <div class="rsvp">
+        <button class="btn yes" id="yes">Sí, obvio 💗</button>
+        <button class="btn no" id="no">Mmm... no sé</button>
+      </div>
+      <p class="msg" id="rsvpMsg" aria-live="assertive"></p>
+
+      <details class="details">
+        <summary>Lista editable de cositas</summary>
+        <ul id="list" class="list"></ul>
+        <div class="add">
+          <input id="newItem" type="text" placeholder="Agregar ítem" aria-label="Nuevo ítem">
+          <button class="btn tiny" id="addBtn">Añadir</button>
+        </div>
+      </details>
+
+      <div class="stickers">
+        <div class="sticker heart" draggable="true" title="Arrástrame"></div>
+        <div class="sticker star" draggable="true" title="Arrástrame"></div>
+        <div class="sticker cat" draggable="true" title="Arrástrame"></div>
+      </div>
+    </section>
+
+    <footer class="center foot">
+      <small> Hecho por majin</small>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
